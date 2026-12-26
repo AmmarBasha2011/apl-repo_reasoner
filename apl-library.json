@@ -1,0 +1,20 @@
+{
+  "name": "repo_reasoner",
+  "package": "repo-reasoner",
+  "version": "1.0.0",
+  "title": "مكتبة repo_reasoner للغة APL",
+  "description": "مكتبة repo_reasoner للغة APL. كلمات عربية للغة APL تلف حزمة source.",
+  "entry": "repo_reasoner_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "repo-reasoner"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "repo_reasoner"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-repo_reasoner"
+}
