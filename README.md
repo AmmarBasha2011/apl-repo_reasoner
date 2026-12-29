@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة repo_reasoner للغة APL
 
 مكتبة repo_reasoner للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `source`.
